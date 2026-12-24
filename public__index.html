@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f9ff" />
+    <meta
+      name="description"
+      content="Scan messages, screenshots and voice notes for scam signals in English, Urdu or Roman Urdu on your own device."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="./assets/logo.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preload" href="./assets/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <title>ScamShield AI</title>
+  </head>
+  <body>
+    <div id="backdrop" aria-hidden="true"></div>
+    <header id="top"></header>
+    <main id="app" tabindex="-1"></main>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="modal"></dialog>
+    <noscript>ScamShield AI needs JavaScript to analyze messages on your device.</noscript>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

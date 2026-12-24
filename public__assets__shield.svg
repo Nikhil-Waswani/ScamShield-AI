@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 148" fill="none">
+<defs>
+ <linearGradient id="edge" x1="0" y1="0" x2=".9" y2=".95"><stop stop-color="#fff"/><stop offset=".35" stop-color="#e0ebff"/><stop offset=".7" stop-color="#7b91fc"/><stop offset="1" stop-color="#d4e9ff"/></linearGradient>
+ <linearGradient id="finish" x1=".08" y1=".05" x2=".92" y2="1"><stop stop-color="#80c6ff"/><stop offset=".25" stop-color="#3e84fe"/><stop offset=".62" stop-color="#304bf1"/><stop offset="1" stop-color="#3314c4"/></linearGradient>
+ <linearGradient id="glint" x1=".1" y1=".25" x2=".9" y2=".7"><stop stop-color="white" stop-opacity=".72"/><stop offset=".48" stop-color="white" stop-opacity=".05"/><stop offset="1" stop-color="white" stop-opacity=".52"/></linearGradient>
+ <linearGradient id="light" x1=".85" y1=".01" x2=".3" y2=".95"><stop stop-color="#3d56f2"/><stop offset=".63" stop-color="#363dda"/><stop offset="1" stop-color="#3423c1"/></linearGradient>
+ <linearGradient id="glass" x1=".18" y1=".05" x2=".76" y2="1"><stop stop-color="#cee4ff"/><stop offset=".51" stop-color="#ffffff"/><stop offset="1" stop-color="#a3bafa"/></linearGradient>
+ <filter id="blur" x="-1" y="-2" width="3" height="5"><feGaussianBlur stdDeviation="4.5"/></filter>
+ <path id="s" d="M70 9Q74 7 78 9Q100 21 124 25Q131 26 131 33L130 58C129 89 111 118 79 134Q74 137 69 134C37 118 19 89 18 58L17 33Q17 26 24 25Q48 21 70 9Z"/>
+</defs>
+<ellipse cx="74" cy="137" rx="31" ry="3" fill="#3f55ff" opacity=".32" filter="url(#blur)"/>
+<use href="#s" fill="#95a7f4" transform="translate(0 2)"/>
+<use href="#s" fill="url(#edge)" stroke="#a5bafb" stroke-width="1.1"/>
+<g transform="translate(5.18 4.9) scale(.93)"><use href="#s" fill="url(#finish)" stroke="#fff" stroke-width="1.6"/>
+<path d="M74 8Q76 8 78 9Q100 21 124 25Q131 26 131 33L130 58C129 89 111 118 79 134Q76 136 74 136Z" fill="url(#light)" opacity=".58"/>
+<g transform="translate(5.92 5.6) scale(.92)"><use href="#s" stroke="url(#glint)" stroke-width="2"/></g>
+<path d="M24 33Q48 28 74 15V72Q42 66 26 81Q21 61 24 33Z" fill="#fff" opacity=".09"/>
+<path d="M48 70 66 88 102 50" stroke="#160885" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity=".36" transform="translate(0 4)"/>
+<path d="M48 70 66 88 102 50" stroke="url(#glass)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 69 66 87 102 49" stroke="#fff" stroke-width="10.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

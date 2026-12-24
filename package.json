@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "build": "bash scripts/build.sh",
+    "pretest": "node restore.mjs",
+    "predev": "node restore.mjs",
+    "prestart": "node restore.mjs",
+    "prebuild": "node restore.mjs"
+  }
+}
